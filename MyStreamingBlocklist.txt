@@ -1,0 +1,7 @@
+!
+! Title: My Streaming Blocklist
+! Description: List for blocking ads and trackers. Prioritizes functionality over blocking. Risks of incorrect blocking are higher than in the small version of OISD Blocklist.
+! Version: 1.0
+!
+||origin.amazon-ads-attestation.com
+
